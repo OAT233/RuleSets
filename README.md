@@ -10,3 +10,5 @@
 [BM7](https://github.com/blackmatrix7/ios_rule_script)    
 [Sukka](https://github.com/SukkaW/Surge)
 
+### 自用模块
+- [Duolingo Max 解锁（Surge）](Module/DuolingoMax.sgmodule) — 模块安装后自动对 `duolingo` 相关域名启用 MITM，脚本见 [Scripts/duolingo-max.js](Scripts/duolingo-max.js)
