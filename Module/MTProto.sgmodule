@@ -1,0 +1,9 @@
+#!name=MT Proto
+#!desc=Use Surge as a MT Proto server
+
+[MTProto]
+interface = 127.0.0.1
+port = 6159
+secret = 00000000000000000000000000000000
+ipv6 = true
+dc-config-url = https://ruleset.skk.moe/Internal/mtproto-dc-config.json
