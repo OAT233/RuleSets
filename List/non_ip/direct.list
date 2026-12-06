@@ -1,0 +1,8 @@
+# NTP 时间同步
+DEST-PORT,123
+# 轻小说文库
+DOMAIN-SUFFIX,wenku8.net
+# 香港数字银行
+DOMAIN-SUFFIX,za.group // 众安银行
+DOMAIN-SUFFIX,airstarbank.com // 象象银行（天星）
+DOMAIN-SUFFIX,welab.bank // Welab Bank（汇立）

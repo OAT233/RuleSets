@@ -1,0 +1,3 @@
+# GitHub Releases 大文件下载（避免被 cdn.conf 截流到 Proxy）
+DOMAIN,objects.githubusercontent.com
+DOMAIN,release-assets.githubusercontent.com
