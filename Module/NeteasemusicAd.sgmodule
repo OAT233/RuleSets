@@ -37,8 +37,8 @@
 # 关注列表 (显示未关注)
 网易云音乐_关注 = type=http-response,pattern=^https?:\/\/(ipv4|interface\d?)\.music\.163\.com\/x?e?api\/user\/follow\/users\/mixed\/get,requires-body=1,max-size=0,timeout=20,binary-body-mode=1,script-path=https://raw.githubusercontent.com/OAT233/RuleSets/main/Scripts/wyyad.js
 
-# App 内设置页 (2026-06-28 wyyad.js 暂不支持 http-request /wyy-settings，已注释)
-# 网易云音乐_设置页 = type=http-request,pattern=^https?:\/\/music\.163\.com\/wyy-settings,requires-body=0,timeout=20,script-path=https://raw.githubusercontent.com/OAT233/RuleSets/main/Scripts/wyyad.js
+# App 内设置页
+网易云音乐_设置页 = type=http-request,pattern=^https?:\/\/music\.163\.com\/wyy-settings,requires-body=0,timeout=20,script-path=https://raw.githubusercontent.com/OAT233/RuleSets/main/Scripts/wyyad.js
 
 [Rule]
 DOMAIN,iadmusicmat.music.126.net,REJECT-NO-DROP
