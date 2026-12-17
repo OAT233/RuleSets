@@ -1,4 +1,3 @@
-# Original author: Yu9191 (backup copy after upstream repo closed)
 #!name= 网易云音乐去广告
 #!desc= 全面净化 - 自定义Tab名称
 #!author= Yu9191
@@ -8,6 +7,7 @@
 #!arguments-desc= 底部Tab: 1=隐藏, 0=显示\n自定义名称: 留空则保持原名，填写则替换显示\n顶部Tab: 0=隐藏, 1=显示 (默认只留 心动 + 推荐)\n首页卡片: 1=显示, 0=隐藏
 #!date= 2026-11-25
 #!icon= https://raw.githubusercontent.com/Keywos/rule/main/tv/app/144px/Netease.png
+# Original author: Yu9191 (backup copy after upstream repo closed)
 
 [Script]
 # 通用接口 | 评论区、广告、红点等
