@@ -34,6 +34,12 @@
 - [Module/MTProto.sgmodule](Module/MTProto.sgmodule) — Surge 本机 MTProto 代理模块（已脱敏，默认仅监听 `127.0.0.1:6159`，开启 `ipv6 = true`）
 - [Module/DuolingoMax.sgmodule](Module/DuolingoMax.sgmodule) — Duolingo Max 解锁模块，安装后自动对 `duolingo` 相关域名启用 MITM，配套脚本见 [Scripts/duolingo-max.js](Scripts/duolingo-max.js)
 
+### 第三方模块备份
+
+- [Module/NeteasemusicAd.sgmodule](Module/NeteasemusicAd.sgmodule) / [Scripts/wyyad.js](Scripts/wyyad.js) — **网易云音乐去广告模块与脚本，原作者为 Yu9191**（原仓库 `Yu9191/NeteasemusicAd`）。因原仓库已关闭，特在此备份模块与脚本以确保个人配置长期可用。
+  - 模块 Raw 地址：`https://raw.githubusercontent.com/OAT233/RuleSets/main/Module/NeteasemusicAd.sgmodule`
+  - 脚本 Raw 地址：`https://raw.githubusercontent.com/OAT233/RuleSets/main/Scripts/wyyad.js`
+
 ## 参考与推荐
 
 ### Surge 配置文件推荐
