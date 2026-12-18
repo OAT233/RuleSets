@@ -36,6 +36,9 @@
 
 ### 第三方模块备份
 
+- [Module/SiriLLM.sgmodule](Module/SiriLLM.sgmodule) — **Siri 大模型（Siri LLM）模块备份（已脱敏，不含 API 密钥），原作者为 baby**（上游 `SirilLM/siri-llm`，脚本与完整源码同步维护于自用 Fork [OAT233/siri-llm](https://github.com/OAT233/siri-llm)）。
+  - 模块 Raw 地址：`https://raw.githubusercontent.com/OAT233/RuleSets/main/Module/SiriLLM.sgmodule`
+  - Fork 模块 / 脚本源：`https://raw.githubusercontent.com/OAT233/siri-llm/main/Siri.LLM.sgmodule`
 - [Module/NeteasemusicAd.sgmodule](Module/NeteasemusicAd.sgmodule) / [Scripts/wyyad.js](Scripts/wyyad.js) — **网易云音乐去广告模块与脚本，原作者为 Yu9191**（原仓库 `Yu9191/NeteasemusicAd`）。因原仓库已关闭，特在此备份模块与脚本以确保个人配置长期可用。
   - 模块 Raw 地址：`https://raw.githubusercontent.com/OAT233/RuleSets/main/Module/NeteasemusicAd.sgmodule`
   - 脚本 Raw 地址：`https://raw.githubusercontent.com/OAT233/RuleSets/main/Scripts/wyyad.js`
